@@ -9,18 +9,18 @@ export function Pricing() {
   const plans = [
     {
       duration: "3 Months",
-      price: "₹9,999",
-      features: ["Daily 1:1 Mentorship", "Weekly Tests", "Tracking Dashboard", "Personal Study Plan"]
+      price: "₹4999",
+      features: ["Daily 1:1 Mentorship", "Chapterwise Tests", "Tracking Dashboard", "Personal Study Plan"]
     },
     {
       duration: "6 Months",
-      price: "₹17,999",
-      features: ["Everything in 3 Months", "Advanced Rank Strategy", "Priority Doubt Support", "Parent Weekly Calls"],
+      price: "₹8999",
+      features: ["Everything in 3 Months", "Advanced Rank Strategy", "24*7 Doubt Support", "Parent Weekly Calls"],
       popular: true
     },
     {
       duration: "12 Months",
-      price: "₹29,999",
+      price: "₹14999",
       features: ["Full Preparation Control", "Priority Mentor Access", "Unlimited Tests", "Exam Day Strategy"]
     }
   ];
